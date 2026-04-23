@@ -10,11 +10,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@grpc/grpc-js": "1.1",
-    "@grpc/proto-loader": "^0.5.6",
-    "fastify": "3.2",
+    "@grpc/grpc-js": "1.8",
+    "@grpc/proto-loader": "^0.8.0",
+    "fastify": "5.8",
     "middie": "5.1",
-    "node-fetch": "^2.6.2",
+    "node-fetch": "^3.3.2",
     "statsd-client": "^0.4.4"
   }
 }
