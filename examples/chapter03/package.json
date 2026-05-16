@@ -1,6 +1,6 @@
 {
   "dependencies": {
     "autocannon": "^6.5.0",
-    "fastify": "3.2"
+    "fastify": "5.8"
   }
 }
